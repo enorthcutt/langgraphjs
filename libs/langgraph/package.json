@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@langchain/anthropic": "^0.3.12",
-    "@langchain/community": "^0.3.27",
+    "@langchain/community": "^1.1.28",
     "@langchain/core": "^0.3.40",
     "@langchain/langgraph-checkpoint-postgres": "workspace:*",
     "@langchain/langgraph-checkpoint-sqlite": "workspace:*",
